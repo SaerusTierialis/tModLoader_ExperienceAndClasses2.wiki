@@ -1,9 +1,9 @@
 ## Table of Contents
 - [Overview](#overview)
 - [Tiers](#tiers)
-  * [Tier 1](#tier-1)
-  * [Tier 2](#tier-2)
-  * [Tier 3](#tier-3)
+  * [Tier 1 - Novice](#tier-1---novice)
+  * [Tier 2 - First Specialization](#tier-2---first-specialization)
+  * [Tier 3 - Second Specialization](#tier-3---second-specialization)
 - [Subclass](#subclass)
 - [Mastery](#mastery)
 - [Progress](#progress)
@@ -14,13 +14,13 @@ One of the main features of this mod is the addition of several RPG-style classe
 **Most classes are not based around a specific weapon/damage type. For example, "projectile" means any projectile (ranged, magic, etc.) and "close-combat" means any damage while you are near the target. However, there are minion-specific classes.**
 
 ## Tiers
-### Tier 1
+### Tier 1 - Novice
 Players start as an unspecialized novice class. This is the only tier 1 class. At level 10, all tier 2 classes will be unlocked and the first specialization can be made.
 
-### Tier 2
+### Tier 2 - First Specialization
 There are several tier 2 classes to choose from, each with their own unique style. This is where classes should start to feel unique. At level 50, you gain access to the corresponding tier 3 class(es). For example, maxing the tier 2 "close-combat" class will unlock all tier 3 "close-combat" options.
 
-### Tier 3
+### Tier 3 - Second Specialization
 This final tier expands upon the selection that was made at tier 2. Most class lines have two options to choose from at tier 3. These classes have a soft cap of level 100 and a hard cap of 255 (which is quite unattainable without cheating).
 
 ## Subclass
