@@ -15,3 +15,4 @@ There have been a few versions of the Revamp. At the time of writing this, there
 1. [Abilities](./Abilities)
 1. [Attributes](./Attributes)
 1. [ModConfig](./ModConfig)
+1. [Monster Rebalancing](./Monster-Rebalancing)
