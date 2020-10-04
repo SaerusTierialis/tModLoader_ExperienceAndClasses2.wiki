@@ -42,6 +42,9 @@ There is a setting in the server-side ModConfig that toggles catch-up mode. When
 
 # Progress
 - [x] system for tracking xp / levels
+- [x] global multiplier
+- [x] multiplayer modifier
+- [x] catch-up system
 - [x] save/load
 - [x] grant character xp
 - [ ] grant class xp (active class only)
