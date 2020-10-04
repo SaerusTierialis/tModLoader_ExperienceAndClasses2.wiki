@@ -11,7 +11,7 @@
 ## Overview
 One of the main features of this mod is the addition of several RPG-style classes. These can be freely set using custom UI while out of combat. Classes gain XP and level up, gaining per-level attribute bonuses. As you progress with a class, you will also unlock active abilities and passive skills.
 
-**Most classes are not based around a specific weapon/damage type. For example, "projectile" means any projectile (ranged, magic, etc.) and "close-combat" means any damage while you are near the target. However, there are minion-specific classes.**
+**Most classes are not based around a specific weapon/damage type. For example, "projectile" means any projectile (ranged, magic, etc.) and "close-combat" means any damage while you are near the target. Most classes work with custom damage types from other mods.**
 
 ## Tiers
 ### Tier 1 - Novice
