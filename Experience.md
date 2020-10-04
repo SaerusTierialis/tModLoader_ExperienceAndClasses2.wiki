@@ -30,13 +30,13 @@ There is a setting in the server-side ModConfig that acts as a global multiplier
 There is a setting in the server-side ModConfig that toggles catch-up mode. When enabled, low level players receive bonus XP while playing with high level players.
 
 # Status
-[x] system for tracking xp / levels
-[x] save/load
-[x] grant character xp
-[ ] grant class xp
-[x] monster rewards
-[x] fishing rewards
-[ ] tree chopping rewards
-[ ] mining / smashing rewards
-[ ] prevent duplicate rewards when replacing tiles
-[ ] confirm that the old mining bug has been resolved
+- [x] system for tracking xp / levels
+- [x] save/load
+- [x] grant character xp
+- [ ] grant class xp (active class only)
+- [x] monster rewards
+- [x] fishing rewards
+- [ ] tree chopping rewards
+- [ ] mining / smashing rewards
+- [ ] prevent duplicate rewards when replacing tiles
+- [ ] confirm that the old mining bug has been resolved
