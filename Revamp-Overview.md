@@ -1,11 +1,9 @@
-__TOC__
+# Experience (XP) and Levels
 
-# Experience (XP) / Levels
-
-## Types
+## Types of XP
 Whenever you are awarded XP, you gain equal amounts of *character XP* and *class XP*. Character levels unlock additional attribute points to allocate. Class XP is earned for the current active class. Class levels both unlock features of the class as well as scale those features.
 
-## Sources
+## Sources of XP
 
 ### Monsters
 Defeating monsters is the main source of XP. The value of a monster is determined by its life, damage, and defense. Some monsters, such as those spawned by statues, do not award XP. Monsters with extreme defense (e.g., certain segments of crawltipedes) use an alternative value calculation to keep their value reasonable. The value calculation is performed before any modifiers to monster stats (e.g., expert mode).
@@ -15,10 +13,16 @@ To improve performance, monster value uses a lookup system. In the event that a 
 ### Fishing
 Successfully catching anything awards XP based on the fish/item's rarity.
 
+### Chopping Trees
+TODO
+
+### Mining Ore / Smashing Valuables
+TODO
+
 ## Multiplayer
 When playing in multiplayer, all XP is shared. Additionally, there is a small bonus per player and final values are rounded up.
 
-## Modifiers
+## Modifiers to XP
 ### Config
 There is a setting in the server-side ModConfig that acts as a global multiplier for all XP rewards.
 
