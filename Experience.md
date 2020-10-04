@@ -14,10 +14,10 @@ To improve performance, monster value uses a lookup system. In the event that a 
 Successfully catching anything awards XP based on the fish/item's rarity.
 
 ### Chopping Trees
-TODO
+When a tree is chopped, each segment has a chance to award a small amount of XP.
 
 ### Mining Ore / Smashing Valuables
-TODO
+Mining ores and smashing valuables (e.g., pots) awards an amount of XP based on the tool power requirement of the tile. There is a system in place to prevent awarding XP from tiles that have been placed back down.
 
 ## Multiplayer
 When playing in multiplayer, all XP is shared. Additionally, there is a small bonus per player and final values are rounded up.
@@ -38,3 +38,5 @@ There is a setting in the server-side ModConfig that toggles catch-up mode. When
 [x] fishing rewards
 [ ] tree chopping rewards
 [ ] mining / smashing rewards
+[ ] prevent duplicate rewards when replacing tiles
+[ ] confirm that the old mining bug has been resolved
