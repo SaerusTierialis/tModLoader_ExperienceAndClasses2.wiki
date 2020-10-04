@@ -54,3 +54,4 @@ There is a setting in the server-side ModConfig that toggles catch-up mode. When
 - [ ] mining / smashing rewards
 - [ ] prevent duplicate rewards when replacing tiles
 - [ ] resolve mining xp bug (grants massive xp in certain circumstances)
+- [ ] console commands
