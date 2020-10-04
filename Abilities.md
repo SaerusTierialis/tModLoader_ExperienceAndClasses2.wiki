@@ -14,3 +14,5 @@ As a first pass, there will be several hotkeys that can be set in the main setti
 - [ ] reimplement active ability system
 - [ ] reimplement cooldown tracking
 - [ ] reimplement mana cost system
+- [ ] level scaling (precalc)
+- [ ] attribute scaling (realtime)
