@@ -31,7 +31,7 @@ When a tree is chopped, each segment has a chance to award a small amount of XP.
 Mining ores and smashing valuables (e.g., pots) awards an amount of XP based on the tool power requirement of the tile. There is a system in place to prevent awarding XP from tiles that have been placed back down.
 
 ## Multiplayer
-When playing in multiplayer, all XP is shared. Experience awards are divided by the number of eligible players, but there is a small bonus applied for each player after the first. Final values are rounded up.
+When playing in multiplayer, all XP rewards are shared. Experience awards are divided by the number of eligible players, but there is a small bonus applied for each player after the first. Final values are rounded up.
 
 ## Modifiers to XP
 ### Global Multiplier
