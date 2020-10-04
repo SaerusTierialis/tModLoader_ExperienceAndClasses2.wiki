@@ -27,7 +27,7 @@ This final tier expands upon the selection that was made at tier 2. Most class l
 Once you have any tier 3 class at level 50, you will unlock the subclass system. This allows you to have a second class active, which creates many new build options. The subclass gains less XP and has a limit on its effective level (based on your character level). The attribute bonuses from the subclass are also further reduced. The primary class will still gain full XP. There is no penalty for using a subclass.
 
 ## Mastery
-Reaching max level on each class grants a specific character-wide attribute bonus. Higher tier classes grant more significant bonuses. Those who enjoy completion may work towards maxing all classes to unlock all of the bonuses.
+Reaching max level on each class grants a specific character-wide attribute bonus. Higher tier classes grant more significant bonuses. Tier 3 mastery is unlocked at the soft cap (level 100). Those who enjoy completion may work towards maxing all classes to unlock all of the bonuses.
 
 ## Progress
 - [ ] redo ui
