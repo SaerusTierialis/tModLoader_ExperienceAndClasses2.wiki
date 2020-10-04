@@ -12,7 +12,7 @@
 - [Progress](#progress)
 
 ## Types of XP / Levels
-Whenever you are awarded XP, you gain equal amounts of *character XP* and *class XP*. Character levels unlock additional attribute points to allocate. Class XP is earned for the current active class. Class levels both unlock features of the class as well as scale those features.
+Whenever you are awarded XP, you gain equal amounts of **character XP** and **class XP**. Character levels unlock additional attribute points to allocate. Class XP is earned for the current active class. Class levels unlock features of the class and scale those features.
 
 ## Sources of XP
 
