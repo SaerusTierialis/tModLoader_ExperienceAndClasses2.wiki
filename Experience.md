@@ -7,6 +7,7 @@
     + [Mining Ore / Smashing Valuables](#mining-ore---smashing-valuables)
   * [Multiplayer](#multiplayer)
   * [Modifiers to XP](#modifiers-to-xp)
+    + [Consumables](#consumables)
     + [Global Multiplier](#global-multiplier)
     + [Catch-Up System (multiplayer)](#catch-up-system--multiplayer-)
 - [Progress](#progress)
@@ -34,6 +35,10 @@ Mining ores and smashing valuables (e.g., pots) awards an amount of XP based on 
 When playing in multiplayer, all XP rewards are shared. Experience awards are divided by the number of eligible players, but there is a small bonus applied for each player after the first. Final values are rounded up. This system is intended to keep players from falling behind (e.g., when one player is spending time building or organizing).
 
 ## Modifiers to XP
+
+### Consumables
+Food buffs will provide a small bonus to experience gain. There will also be at least one craftable potion that provides a larger bonus.
+
 ### Global Multiplier
 There is a setting in the server-side ModConfig that acts as a global multiplier for all XP rewards.
 
@@ -55,3 +60,5 @@ There is a setting in the server-side ModConfig that toggles catch-up mode. When
 - [ ] prevent duplicate rewards when replacing tiles
 - [ ] resolve mining xp bug (grants massive xp in certain circumstances)
 - [ ] console commands
+- [ ] consumables bonus
+- [ ] add xp rate potion
