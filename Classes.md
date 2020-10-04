@@ -11,5 +11,5 @@ TODO
 Reaching max level on each class grants a specific character-wide attribute bonus. 
 
 ## Progress
-- [ ] mastery bonus
 TODO
+- [ ] mastery bonus
