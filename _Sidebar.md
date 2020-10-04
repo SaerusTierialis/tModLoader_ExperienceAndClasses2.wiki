@@ -1,2 +1,2 @@
 Revamp Overview
-1. [Experience](#Experience)
+1. [Experience](/Experience)
