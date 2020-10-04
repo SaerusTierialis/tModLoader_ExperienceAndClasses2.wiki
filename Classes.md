@@ -37,3 +37,4 @@ Reaching max level on each class grants a specific character-wide attribute bonu
 - [ ] subclass system
 - [ ] mastery bonus
 - [ ] multiplayer syncing of active class(es) and effective level(s)
+- [ ] prevent switching class during combat
