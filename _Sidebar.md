@@ -1,4 +1,5 @@
 ## Revamp Overview
+1. [Home](./Home)
 1. [Experience](./Experience)
 1. [Classes](./Classes)
 1. [Abilities](./Abilities)
