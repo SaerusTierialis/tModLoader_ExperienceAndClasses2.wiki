@@ -35,3 +35,4 @@ There are some special cases such as:
 - [ ] reimplement custom crit
 - [ ] reimplement custom use-time bonus
 - [ ] reimplement class-specific changes
+- [ ] prevent resetting points during combat
