@@ -6,7 +6,7 @@ Prior to the revamp, classes were crafted tokens that could be equipped as acces
 
 Revamp differs in that classes are now toggles in a UI rather than accessory items. The classes also have their own levels and their bonuses have been standardized into "attributes". Overall character level still exists, but it is separate from classes and provides allocable points for the attribute system, which adds a new layer of customization. One of the main changes is that all classes will have an assortment of passive and active skills with the goal of creating several new playstyles. There are also several small additions such as non-combat experience rewards, changes to class tier advancement, and more.
 
-## Note on Revamp Versions
+## Note on Revamp Beta Versions
 There have been a few versions of the Revamp. At the time of writing this, there is a functional but incomplete version 1.9.x that is available on our [Discord](https://discord.com/invite/KXf9zen). However, 1.9.x is no longer being developed. After a long hiatus, I decided to start fresh and a new and improved version (2.0.x) is now underway.
 
 The "Progress" sections on this wiki are for the new 2.0.x version which is not yet available.
