@@ -61,4 +61,5 @@ There is a setting in the server-side ModConfig that toggles catch-up mode. When
 - [ ] resolve mining xp bug (grants massive xp in certain circumstances)
 - [ ] console commands
 - [ ] food bonus
-- [ ] add xp rate potion
+- [ ] add xp rate potions
+- [ ] scale non-combat xp based on character level to keep it relevant
