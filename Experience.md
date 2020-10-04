@@ -1,5 +1,5 @@
 ## Table of Contents
-  * [Types of XP / Levels](#types-of-xp-and-levels)
+  * [Types of XP and Levels](#types-of-xp-and-levels)
   * [Sources of XP](#sources-of-xp)
     + [Monsters](#monsters)
     + [Fishing](#fishing)
