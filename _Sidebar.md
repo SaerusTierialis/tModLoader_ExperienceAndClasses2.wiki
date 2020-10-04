@@ -4,3 +4,4 @@
 1. [Abilities](./Abilities)
 1. [Attributes](./Attributes)
 1. [ModConfig](./ModConfig)
+1. [Monster Rebalancing](./Monster-Rebalancing)
