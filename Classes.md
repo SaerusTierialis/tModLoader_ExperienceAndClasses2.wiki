@@ -31,6 +31,7 @@ Reaching max level on each class grants a specific character-wide attribute bonu
 
 ## Progress
 - [ ] redo ui
+- [ ] add ability/passive preview to class selection UI
 - [ ] add first set of classes back in
 - [ ] save/load xp and levels
 - [ ] subclass system
