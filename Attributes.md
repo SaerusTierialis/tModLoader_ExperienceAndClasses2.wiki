@@ -5,7 +5,11 @@ TODO
 TODO
 
 ## Sources
-Attribute values are the sum of (a) allocated points, (b) per-level bonuses from classes, (c) mastery bonuses (see [Classes](./Classes#Mastery)), and (d) any temporary buffs.
+Attribute values are the sum of:
+1. allocated points
+1. per-level bonuses from classes
+1. mastery bonuses (see [Classes](./Classes#Mastery))
+1. any temporary buffs
 
 ## Specific Bonuses
 TODO
