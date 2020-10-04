@@ -1,8 +1,3 @@
-## Table of Contents
-TODO
+This will be added once the revamp is further along.
 
-## Overview
-TODO
-
-## Progress
-TODO
+Most likely, monsters will receive a significant bonus to their life and small bonuses to defense and damage.
