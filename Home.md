@@ -6,5 +6,6 @@ Revamp differs in that classes are now toggles in a UI rather than accessory ite
 ## Revamp Overview
 1. [Experience](./Experience)
 1. [Classes](./Classes)
+1. [Abilities](./Abilities)
 1. [Attributes](./Attributes)
 1. [ModConfig](./ModConfig)
