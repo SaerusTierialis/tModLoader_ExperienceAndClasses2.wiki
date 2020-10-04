@@ -1,5 +1,5 @@
 ## Table of Contents
-  * [Types of XP / Levels](#types-of-xp--levels)
+  * [Types of XP / Levels](#types-of-xp-and-levels)
   * [Sources of XP](#sources-of-xp)
     + [Monsters](#monsters)
     + [Fishing](#fishing)
@@ -11,7 +11,7 @@
     + [Catch-Up System (multiplayer)](#catch-up-system--multiplayer-)
 - [Progress](#progress)
 
-## Types of XP / Levels
+## Types of XP and Levels
 Whenever you are awarded XP, you gain equal amounts of **character XP** and **class XP**. Character levels unlock additional attribute points to allocate. Class XP is earned for the current active class. Class levels unlock features of the class and scale those features.
 
 ## Sources of XP
