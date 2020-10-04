@@ -23,7 +23,7 @@ Mining ores and smashing valuables (e.g., pots) awards an amount of XP based on 
 When playing in multiplayer, all XP is shared. Additionally, there is a small bonus per player and final values are rounded up.
 
 ## Modifiers to XP
-### Config
+### Global Multiplier
 There is a setting in the server-side ModConfig that acts as a global multiplier for all XP rewards.
 
 ### Catch-Up System (multiplayer)
