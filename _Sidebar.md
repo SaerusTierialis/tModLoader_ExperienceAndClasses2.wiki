@@ -1,2 +1,5 @@
-Revamp Overview
+## Revamp Overview
 1. [Experience](./Experience)
+1. [Classes](./Classes)
+1. [Attributes](./Attributes)
+1. [ModConfig](./ModConfig)
