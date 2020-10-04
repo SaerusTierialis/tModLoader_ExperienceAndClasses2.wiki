@@ -1,3 +1,6 @@
+## Goal
+The goal of this mod is to implement several RPG systems into Terraria including leveling, class choices, and attribute builds. More generally, the goal is to enable new playstyles (e.g., support) and to add another layer of progression (XP/levels). Due to the nature of these additions, this mod will make players more powerful. This will be addressed with a combination of (a) built-in opportunity costs, drawbacks, etc. and (b) some rebalancing of monster difficulty.
+
 ## Pre-Revamp vs Revamp
 Prior to the revamp, classes were crafted tokens that could be equipped as accessories. All classes used a common character level. Those classes mostly provided fixed stat bonuses, but there were a few passive abilities. Towards the end of pre-revamp, several active abilities were added to the support class with the aim of creating a new playstyle.
 
