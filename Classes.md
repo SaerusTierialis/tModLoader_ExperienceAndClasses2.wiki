@@ -23,7 +23,7 @@ There are several tier 2 classes to choose from, each with their own unique styl
 ### Tier 3 - Second Specialization
 This final tier expands upon the selection that was made at tier 2. Most class lines have two options to choose from at tier 3. These classes have a soft cap of level 100 and a hard cap of 255 (which is quite unattainable without cheating).
 
-## Subclass
+## Subclass *(might not be added, at least at first)*
 Once you have any tier 3 class at level 50, you will unlock the subclass system. This allows you to have a second class active, which creates many new build options. The subclass gains less XP and has a limit on its effective level (based on your character level). The attribute bonuses from the subclass are also further reduced. The primary class will still gain full XP. There is no penalty for using a subclass.
 
 ## Mastery
