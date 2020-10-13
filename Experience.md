@@ -16,7 +16,7 @@
 Whenever you are awarded XP, you gain equal amounts of **character XP** and **class XP**. Character levels unlock additional attribute points to allocate. Class XP is earned for the current active class. Class levels unlock features of the class and scale those features.
 
 ## Sources of XP
-Combat is the primary source of experience, but there are also several non-combat sources. These non-combat sources grant less experience, but scale with character level to remain somewhat relevant.
+Combat is the primary source of experience, but there are also several non-combat sources.
 
 ### Monsters
 Defeating monsters is the main source of XP. The value of a monster is determined by its life, damage, and defense. Some monsters, such as those spawned by statues, do not award XP. Monsters with extreme defense (e.g., certain segments of crawltipedes) use an alternative value calculation to keep their value reasonable. The value calculation is performed before any modifiers to monster stats (e.g., expert mode).
