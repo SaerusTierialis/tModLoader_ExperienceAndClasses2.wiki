@@ -56,11 +56,10 @@ There is a setting in the server-side ModConfig that toggles catch-up mode. When
 - [ ] grant class xp (active class only)
 - [x] monster rewards
 - [x] fishing rewards
-- [ ] tree chopping rewards
-- [ ] mining / smashing rewards
-- [ ] prevent duplicate rewards when replacing tiles
+- [x] tree chopping rewards
+- [x] mining / smashing rewards
+- [x] prevent duplicate rewards when replacing tiles
 - [ ] resolve mining xp bug (grants massive xp in certain circumstances)
 - [ ] console commands
-- [ ] food bonus
+- [x] food bonus (+5% if well fed)
 - [ ] add xp rate potions
-- [ ] scale non-combat xp based on character level to keep it relevant
