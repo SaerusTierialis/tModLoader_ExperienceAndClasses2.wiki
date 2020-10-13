@@ -59,7 +59,7 @@ There is a setting in the server-side ModConfig that toggles catch-up mode. When
 - [x] tree chopping rewards
 - [x] mining / smashing rewards
 - [x] prevent duplicate rewards when replacing tiles
-- [ ] resolve mining xp bug (grants massive xp in certain circumstances)
+- [x] resolve mining xp bug
 - [ ] console commands
 - [x] food bonus (+5% if well fed)
 - [ ] add xp rate potions
