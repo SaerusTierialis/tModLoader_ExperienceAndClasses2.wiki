@@ -10,12 +10,3 @@ Revamp differs in that classes are now toggles in a UI rather than accessory ite
 There have been a few versions of the Revamp. At the time of writing this, there is a functional but incomplete version 1.99.x that is available on our [Discord](https://discord.com/invite/KXf9zen). However, 1.99.x is no longer being developed. After a long hiatus, I decided to start fresh and a new and improved version (2.0.x) is now underway.
 
 The "Progress" sections on this wiki are for the new 2.0.x version which is not yet available.
-
-## Revamp Overview
-1. [Experience](./Experience)
-1. [Classes](./Classes)
-1. [Abilities](./Abilities)
-1. [Attributes](./Attributes)
-1. [ModConfig](./ModConfig)
-1. [Monster Rebalancing](./Monster-Rebalancing)
-1. [Class List](./Class-List)
